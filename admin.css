@@ -1,0 +1,72 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a14; color: #f0f0f5; }
+.admin-layout { display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+.admin-sidebar { background: #12121f; padding: 20px; border-right: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; }
+.admin-logo { font-size: 1.3rem; font-weight: 800; margin-bottom: 30px; background: linear-gradient(135deg, #6d5dfc, #a855f7); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.admin-logo small { display: block; font-size: 0.7rem; color: #707088; -webkit-text-fill-color: #707088; letter-spacing: 2px; }
+.admin-nav { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.admin-nav a { padding: 10px 14px; border-radius: 8px; color: #b0b0c0; text-decoration: none; font-size: 0.92rem; transition: all 0.2s; }
+.admin-nav a:hover { background: rgba(109,93,252,0.12); color: #fff; }
+.admin-nav a.active { background: linear-gradient(135deg, #6d5dfc, #a855f7); color: #fff; font-weight: 600; }
+.admin-back { margin-top: 10px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 12px; }
+.admin-user { display: flex; align-items: center; gap: 10px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 10px; }
+.admin-user strong { display: block; font-size: 0.9rem; }
+.admin-user small { color: #707088; font-size: 0.75rem; }
+.mini-avatar { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+
+.admin-content { padding: 30px 40px; overflow-x: auto; }
+.admin-content h1 { font-size: 1.8rem; margin-bottom: 20px; }
+.admin-content h2 { font-size: 1.3rem; margin: 24px 0 12px; }
+
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 30px; }
+.stat-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 20px; }
+.stat-icon { font-size: 2rem; margin-bottom: 8px; }
+.stat-value { font-size: 2rem; font-weight: 800; color: #6d5dfc; }
+.stat-label { color: #707088; font-size: 0.85rem; margin-top: 4px; }
+
+.admin-table { width: 100%; border-collapse: collapse; background: rgba(255,255,255,0.02); border-radius: 12px; overflow: hidden; margin-top: 16px; }
+.admin-table th { background: rgba(109,93,252,0.15); padding: 12px; text-align: left; font-size: 0.85rem; color: #b0b0c0; text-transform: uppercase; letter-spacing: 0.5px; }
+.admin-table td { padding: 10px 12px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.9rem; }
+.admin-table tr:hover { background: rgba(109,93,252,0.05); }
+.admin-table input, .admin-table select { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 4px 8px; border-radius: 6px; font-size: 0.85rem; }
+.admin-table button { background: rgba(109,93,252,0.2); color: #fff; border: none; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; margin-right: 4px; }
+.admin-table button:hover { background: rgba(109,93,252,0.4); }
+
+.row-admin { background: rgba(245,158,11,0.08) !important; }
+.badge { padding: 3px 8px; border-radius: 10px; font-size: 0.75rem; font-weight: 600; }
+.badge-user { background: rgba(34,197,94,0.2); color: #22c55e; }
+.badge-admin { background: rgba(245,158,11,0.2); color: #f59e0b; }
+.badge-banned { background: rgba(239,68,68,0.2); color: #ef4444; }
+.badge-active { background: rgba(34,197,94,0.2); color: #22c55e; }
+.badge-ended { background: rgba(112,112,136,0.3); color: #707088; }
+.online-on { color: #22c55e; }
+.online-off { color: #707088; }
+.actions button { font-size: 1rem; padding: 4px 8px; }
+
+.admin-search { display: flex; gap: 8px; margin-bottom: 16px; }
+.admin-search input { flex: 1; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 10px 14px; border-radius: 8px; font-size: 0.95rem; }
+.admin-search button { background: #6d5dfc; color: #fff; border: none; padding: 0 20px; border-radius: 8px; cursor: pointer; }
+
+.admin-form { display: flex; flex-direction: column; gap: 12px; max-width: 600px; background: rgba(255,255,255,0.04); padding: 24px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); }
+.admin-form label { font-size: 0.85rem; color: #b0b0c0; margin-bottom: -6px; }
+.admin-form input, .admin-form textarea { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 10px 14px; border-radius: 8px; font-size: 0.95rem; font-family: inherit; }
+.inline-form { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+.inline-form input { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 10px 14px; border-radius: 8px; }
+.inline-form button { background: #6d5dfc; color: #fff; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; }
+
+.btn-primary { background: linear-gradient(135deg, #6d5dfc, #a855f7); color: #fff; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.95rem; }
+.btn-primary:hover { box-shadow: 0 0 20px rgba(109,93,252,0.5); }
+.btn-sm { background: rgba(109,93,252,0.2); color: #fff; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; text-decoration: none; font-size: 0.85rem; display: inline-block; }
+.hint { color: #707088; font-size: 0.85rem; margin-top: 10px; }
+code { background: rgba(0,0,0,0.4); padding: 2px 6px; border-radius: 4px; font-size: 0.85rem; }
+
+.system-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.system-actions button, .system-actions a { background: rgba(255,255,255,0.06); color: #fff; border: 1px solid rgba(255,255,255,0.1); padding: 10px 18px; border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 0.9rem; }
+
+@media (max-width: 900px) {
+    .admin-layout { grid-template-columns: 1fr; }
+    .admin-sidebar { position: static; height: auto; }
+    .admin-content { padding: 20px; }
+    .admin-table { font-size: 0.8rem; }
+    .admin-table th, .admin-table td { padding: 6px; }
+}

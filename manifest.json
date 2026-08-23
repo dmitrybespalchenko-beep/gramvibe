@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "GramVibe — Социальная сеть",
+  "short_name": "GramVibe",
+  "description": "Социальная сеть с миньоном, ареной боёв, стикерами и голосовыми сообщениями",
+  "start_url": "/app.php",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07080d",
+  "theme_color": "#6d5dfc",
+  "lang": "ru",
+  "dir": "ltr",
+  "categories": ["social", "entertainment", "games"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": []
+}
